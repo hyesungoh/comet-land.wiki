@@ -1,1 +1,1 @@
-Welcome to the hyesungoh-land wiki!
+Welcome to the comet-land wiki!
