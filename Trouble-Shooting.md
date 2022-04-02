@@ -11,4 +11,4 @@ npx kill-port 3001
 
 checking 3 apps `NextUI` version
 
-> Blog, Resuem, Core
+> 3 app is Blog, Resuem and Core
